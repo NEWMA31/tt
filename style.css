@@ -1,0 +1,128 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+ 
+    background-image: url('https://images.pexels.com/photos/731217/pexels-photo-731217.jpeg?cs=srgb&dl=pexels-wanderer-731217.jpg&fm=jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 300px; 
+    box-sizing: border-box;
+}
+
+h1 {
+    color: aliceblue;
+    text-shadow: 2px 2px 5px aqua; 
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    text-align: center;
+    padding: 10px;
+}
+
+.p-header {
+    color: rgb(20, 163, 219);
+    text-shadow: 2px 2px 5px aqua; /* Reduced shadow size */
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 0;
+}
+
+nav {
+    text-align: center;
+    margin-top: 20px;
+}
+
+nav a {
+    margin: 0 5px;
+}
+
+
+button {
+    background-color: teal;
+    color: white;
+    border-radius: 2px;
+    height: 36px;
+    width: 105px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: darkcyan;
+    transform: scale(1.05);
+}
+
+
+.destination-section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px; 
+    padding: 30px;
+}
+
+
+.destination-card {
+    width: 300px;
+    height: 300px;
+    border: 10px solid rgb(79, 82, 82);
+    border-radius: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5); 
+    position: relative;
+    color: white;
+    padding: 10px;
+    box-sizing: border-box;
+    overflow: hidden; 
+    text-shadow: 1px 1px 3px black; 
+
+.destination-card h3 {
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+.destination-card p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.destination-card .btn-wrapper {
+    text-align: center;
+    position: absolute; 
+    bottom: 10px;
+    left: 0;
+    right: 0;
+}
+
+
+#contact {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #e9e9e9;
+    margin-top: 30px;
+}
+
+#contact h2 {
+    color: teal;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333; 
+}
+}
